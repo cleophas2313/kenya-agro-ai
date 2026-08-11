@@ -1,0 +1,32 @@
+{
+  "tips": [
+    "Apply mulch around your crops to retain moisture and reduce weeding frequency by up to 70%.",
+    "Test your soil pH before planting – most Kenyan crops thrive in pH 5.5–6.5. Use agricultural lime to correct acidity.",
+    "Intercrop maize with beans to naturally fix nitrogen and improve soil fertility.",
+    "Early morning irrigation reduces evaporation loss by up to 30% compared to midday watering.",
+    "Scout your fields at least twice a week for pests. Early detection saves up to 80% of crop losses.",
+    "Store harvested grain at below 13% moisture content to prevent aflatoxin contamination.",
+    "Plant windbreaks on field edges to reduce soil erosion and protect crops from strong winds.",
+    "Join a farmers' SACCO to access affordable credit for quality inputs at the right time."
+  ],
+  "pestAlerts": [
+    {
+      "pest": "Fall Armyworm",
+      "region": "Central Kenya",
+      "risk": "high",
+      "measures": "Scout for egg masses on maize leaves. Apply Coragen (chlorantraniliprole) or Ampligo when larvae are young. Biological option: Bt sprays early morning."
+    },
+    {
+      "pest": "Aphids",
+      "region": "Rift Valley",
+      "risk": "medium",
+      "measures": "Use reflective mulches to deter aphids. Apply neem-based insecticides. Encourage natural predators like ladybugs by avoiding broad-spectrum pesticides."
+    },
+    {
+      "pest": "Desert Locust",
+      "region": "Northern Kenya",
+      "risk": "medium",
+      "measures": "Report swarms to the county agriculture office immediately. Do not spray alone – coordinate with KALRO and FAO teams for aerial control."
+    }
+  ]
+}

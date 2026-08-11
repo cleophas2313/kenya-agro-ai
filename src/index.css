@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-earth-50: #fdf8f3;
+  --color-earth-100: #f5e6d3;
+  --color-earth-200: #e8c89a;
+  --color-earth-300: #d4a060;
+  --color-earth-400: #c07830;
+  --color-earth-500: #a05820;
+  --color-earth-600: #7a3e18;
+  --color-earth-700: #5a2a10;
+  --color-earth-800: #3a1a08;
+  --color-earth-900: #1e0d04;
+  --color-green-agro: #2d6a2d;
+  --color-green-light: #4a9e4a;
+  --color-green-pale: #d4ecd4;
+  --color-sky-agro: #1e6fa8;
+  --color-sky-light: #e8f4fd;
+}
+
+body {
+  @apply bg-earth-50 text-earth-800 font-sans;
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(45, 106, 45, 0.4); }
+  50% { box-shadow: 0 0 0 12px rgba(45, 106, 45, 0); }
+}
+
+.pulse-glow {
+  animation: pulse-glow 2s infinite;
+}
+
+@keyframes typing {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.typing-dot {
+  animation: typing 1.4s infinite;
+}
+
+.typing-dot:nth-child(2) { animation-delay: 0.2s; }
+.typing-dot:nth-child(3) { animation-delay: 0.4s; }
+
+.scrollbar-thin::-webkit-scrollbar { width: 4px; }
+.scrollbar-thin::-webkit-scrollbar-track { background: transparent; }
+.scrollbar-thin::-webkit-scrollbar-thumb { background: #d4a060; border-radius: 2px; }
